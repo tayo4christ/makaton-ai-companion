@@ -71,7 +71,7 @@ You should see this interface:
 
 You’ll see this confirmation message:
 
-![Settings modal showing Gemini API key input and confirmation message](https://raw.githubusercontent.com/tayo4christ/makaton-ai-companion/main/assets/api-key-settings.jpg)
+![Settings modal showing Gemini API key input and confirmation message](https://raw.githubusercontent.com/tayo4christ/makaton-ai-companion/main/assets/api-key-setting.jpg)
 
 > **“API key saved locally. Try Describe again.”**
 
@@ -101,7 +101,7 @@ It then maps that to the English meaning:
 
 | Without Mapping | With Mapping |
 |-----------------|---------------|
-| ![Screenshot of Makaton AI Companion showing no direct mapping found](https://raw.githubusercontent.com/tayo4christ/makaton-ai-companion/main/assets/demo-no-map.jpg) | ![Screenshot of Makaton AI Companion showing correct mapping to ‘Help’](https://raw.githubusercontent.com/tayo4christ/makaton-ai-companion/main/assets/demo-help.jpg) |
+| ![Screenshot of Makaton AI Companion showing no direct mapping found](https://raw.githubusercontent.com/tayo4christ/makaton-ai-companion/main/assets/Incorrect-demonstration.jpg) | ![Screenshot of Makaton AI Companion showing correct mapping to ‘Help’](https://raw.githubusercontent.com/tayo4christ/makaton-ai-companion/main/assets/correct-demonstration.jpg) |
 
 ---
 
